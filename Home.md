@@ -5,3 +5,6 @@ You can create the files for each exercise set in each chapter by using the `tou
 
 http://i.imgur.com/NBi456Q.png
 
+![](http://i.imgur.com/NBi456Q.png)
+
+
